@@ -1,0 +1,51 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+}
+
+.square {
+  background-color: #f7fff7;
+  border: 1px solid #343434;
+  height: 80px;
+  width: 80px;
+  color: #343434;
+}
+
+.mainScreen {
+  /* padding: 75px; */
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.player {
+  height: 12px;
+  width: 12px;
+  border-radius: 12px;
+  border: 1px solid black;
+  transition: 0.4s ease 0.4s ease;
+}
+
+.messages {
+  background-color: #646cff93;
+  border: 2px solid #646cff;
+  border-radius: 24px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 300px;
+}
+
+.notes {
+  background-color: #646cff;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+}
